@@ -91,11 +91,11 @@ I enjoy working at the intersection of **design, technology, and innovation**.
 
 ### 🎨 Frontend & UI Engineering
 
-<img src="./assets/tech-marquee.svg" width="100%" alt="Animated frontend technology marquee"/>
+<img src="https://raw.githubusercontent.com/sakthiraj93/SakthiRamasamy/main/assets/tech-marquee.svg" width="100%" alt="Animated frontend technology marquee"/>
 
 ### ⚙️ Backend, CMS & eCommerce
 
-<img src="./assets/ai-marquee.svg" width="100%" alt="Animated backend and CMS technology marquee"/>
+<img src="https://raw.githubusercontent.com/sakthiraj93/SakthiRamasamy/main/assets/ai-marquee.svg" width="100%" alt="Animated backend, CMS, eCommerce, and AI technology marquee"/>
 
 ### 🧰 Design & Development Tools
 

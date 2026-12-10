@@ -14,7 +14,7 @@
   <rect width="1200" height="190" rx="20" fill="url(#bg2)"/>
   <rect x="1" y="1" width="1198" height="188" rx="19" fill="none" stroke="#29243D"/>
 
-  <text x="35" y="30" fill="#A78BFA" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">03 / BACKEND, CMS & ECOMMERCE</text>
+  <text x="35" y="30" fill="#A78BFA" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">03 / BACKEND, CMS &amp; ECOMMERCE</text>
 
   <g>
     <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="34s" repeatCount="indefinite"/>
@@ -51,7 +51,7 @@
     <use href="#cms-row" x="1200"/>
   </g>
 
-  <text x="35" y="145" fill="#22D3EE" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">04 / AI & DEVELOPMENT TOOLS</text>
+  <text x="35" y="145" fill="#22D3EE" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">04 / AI &amp; DEVELOPMENT TOOLS</text>
   <g font-family="Arial" font-size="13" font-weight="bold" text-anchor="middle">
     <rect x="35" y="155" width="145" height="26" rx="8" fill="#10202B" stroke="#06B6D4"/>
     <text x="107" y="173" fill="#FFFFFF">Claude AI</text>

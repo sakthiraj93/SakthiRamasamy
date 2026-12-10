@@ -21,7 +21,7 @@
   <rect width="1200" height="250" rx="20" fill="url(#bg)"/>
   <rect x="1" y="1" width="1198" height="248" rx="19" fill="none" stroke="#29243D"/>
 
-  <text x="35" y="32" fill="#A78BFA" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">01 / FRONTEND & UI ENGINEERING</text>
+  <text x="35" y="32" fill="#A78BFA" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">01 / FRONTEND &amp; UI ENGINEERING</text>
   <rect x="35" y="43" width="1130" height="1" fill="#29243D"/>
 
   <!-- First scrolling track -->
@@ -69,7 +69,7 @@
     <use href="#frontend-row" x="1200"/>
   </g>
 
-  <text x="35" y="183" fill="#22D3EE" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">02 / FRAMEWORKS & DESIGN SYSTEMS</text>
+  <text x="35" y="183" fill="#22D3EE" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">02 / FRAMEWORKS &amp; DESIGN SYSTEMS</text>
   <rect x="35" y="194" width="1130" height="1" fill="#29243D"/>
 
   <!-- Second scrolling track -->
