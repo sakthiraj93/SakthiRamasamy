@@ -85,56 +85,38 @@ I enjoy working at the intersection of **design, technology, and innovation**.
 
 <br />
 
+## ⚡ TECH STACK & TECHNOLOGIES
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:312E81,100:164E63&height=76&text=TECH%20STACK%20%26%20TOOLS&fontSize=28&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Tech stack and tools section" />
+
+### 🎨 Frontend & UI Engineering
+
+<img src="./assets/tech-marquee.svg" width="100%" alt="Animated frontend technology marquee"/>
+
+### ⚙️ Backend, CMS & eCommerce
+
+<img src="./assets/ai-marquee.svg" width="100%" alt="Animated backend and CMS technology marquee"/>
+
+### 🧰 Design & Development Tools
+
+<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,vscode,git,github,postman,docker&theme=dark" />
+
+### 🤖 AI Development
+
+<img src="https://img.shields.io/badge/Claude%20AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=heart&logoColor=white" />
+<img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" />
+
 </div>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:27272A,100:164E63&height=54&text=FRONTEND%20%26%20UI%20ENGINEERING&fontSize=19&fontColor=E4E4E7&animation=fadeIn" width="100%" alt="Frontend and UI engineering" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nuxtjs,tailwind,bootstrap,materialui,ionic&theme=dark&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Nuxt.js, Tailwind, Bootstrap, Material UI, and Ionic" />
-</div>
-
-<br />
+---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:27272A,100:164E63&height=54&text=BACKEND%20%26%20DATABASE&fontSize=19&fontColor=E4E4E7&animation=fadeIn" width="100%" alt="Backend and database" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,postgres,mysql,mongodb,firebase&theme=dark&perline=6" alt="Node.js, Express, Laravel, PHP, PostgreSQL, MySQL, MongoDB, and Firebase" />
-</div>
 
-<br />
+**⚡ Always learning. Always building. Always innovating.**
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:27272A,100:164E63&height=54&text=CMS%20%26%20ECOMMERCE&fontSize=19&fontColor=E4E4E7&animation=fadeIn" width="100%" alt="CMS and eCommerce" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=wordpress,shopify&theme=dark&perline=6" alt="WordPress and Shopify" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" alt="PrestaShop" />
-  <img src="https://img.shields.io/badge/Magento-EE672F?style=for-the-badge&logo=magento&logoColor=white" alt="Magento" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:27272A,100:164E63&height=54&text=DESIGN%20%26%20DEVELOPMENT%20TOOLS&fontSize=19&fontColor=E4E4E7&animation=fadeIn" width="100%" alt="Design and development tools" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,vscode,git,github,postman,docker&theme=dark&perline=6" alt="Figma, Photoshop, Illustrator, VS Code, Git, GitHub, Postman, and Docker" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:27272A,100:164E63&height=54&text=AI%20%26%20NEXT-GEN%20DEVELOPMENT&fontSize=19&fontColor=E4E4E7&animation=fadeIn" width="100%" alt="AI and next-generation development" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/Claude%20AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=heart&logoColor=white" alt="Lovable" />
-  <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit" />
-  <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <br /><br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=700&color=67E8F9&center=true&vCenter=true&repeat=true&width=500&lines=Exploring+AI+Agents;Building+LLM+Interfaces;Designing+AI+Copilots;Automating+Development+Workflows" alt="Animated AI interests" />
 </div>
 
 <br />

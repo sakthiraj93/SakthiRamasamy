@@ -1,0 +1,112 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11111B"/>
+      <stop offset="100%" stop-color="#09090F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="250" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="19" fill="none" stroke="#29243D"/>
+
+  <text x="35" y="32" fill="#A78BFA" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">01 / FRONTEND & UI ENGINEERING</text>
+  <rect x="35" y="43" width="1130" height="1" fill="#29243D"/>
+
+  <!-- First scrolling track -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="30s" repeatCount="indefinite"/>
+    <g id="frontend-row">
+      <g font-family="Arial" font-size="15" font-weight="bold" text-anchor="middle">
+        <g transform="translate(85 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#E34F26"/>
+          <text x="83" y="32" fill="#F4F4F5">HTML5</text>
+        </g>
+        <g transform="translate(250 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#1572B6"/>
+          <text x="83" y="32" fill="#F4F4F5">CSS3</text>
+        </g>
+        <g transform="translate(415 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#F7DF1E"/>
+          <text x="83" y="32" fill="#F4F4F5">JavaScript</text>
+        </g>
+        <g transform="translate(580 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#3178C6"/>
+          <text x="83" y="32" fill="#F4F4F5">TypeScript</text>
+        </g>
+        <g transform="translate(745 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#61DAFB"/>
+          <text x="83" y="32" fill="#F4F4F5">React</text>
+        </g>
+        <g transform="translate(910 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#FFFFFF"/>
+          <text x="83" y="32" fill="#F4F4F5">Next.js</text>
+        </g>
+        <g transform="translate(1075 95)">
+          <rect width="145" height="52" rx="12" fill="#191629" stroke="#8B5CF6"/>
+          <circle cx="20" cy="26" r="5" fill="#00DC82"/>
+          <text x="83" y="32" fill="#F4F4F5">Nuxt.js</text>
+        </g>
+      </g>
+    </g>
+    <use href="#frontend-row" x="1200"/>
+  </g>
+
+  <text x="35" y="183" fill="#22D3EE" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="3">02 / FRAMEWORKS & DESIGN SYSTEMS</text>
+  <rect x="35" y="194" width="1130" height="1" fill="#29243D"/>
+
+  <!-- Second scrolling track -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="32s" repeatCount="indefinite"/>
+    <g id="ui-row">
+      <g font-family="Arial" font-size="14" font-weight="bold" text-anchor="middle">
+        <g transform="translate(45 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Tailwind CSS</text>
+        </g>
+        <g transform="translate(210 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Bootstrap</text>
+        </g>
+        <g transform="translate(375 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Material UI</text>
+        </g>
+        <g transform="translate(540 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Material Design</text>
+        </g>
+        <g transform="translate(705 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Ionic</text>
+        </g>
+        <g transform="translate(870 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Responsive UI</text>
+        </g>
+        <g transform="translate(1035 205)">
+          <rect width="150" height="38" rx="10" fill="#10202B" stroke="#06B6D4"/>
+          <text x="75" y="229" fill="#E4E4E7">Design Systems</text>
+        </g>
+      </g>
+    </g>
+    <use href="#ui-row" x="1200"/>
+  </g>
+</svg>
