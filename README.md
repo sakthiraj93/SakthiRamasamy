@@ -105,41 +105,78 @@ I enjoy working at the intersection of design, technology and innovation.
 
 ---
 
-## ⚡ TECH STACK
+## ⚡ TECH STACK & TECHNOLOGIES
 
-### Frontend & Frameworks
+\<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nuxtjs,tailwind,bootstrap,ionic&theme=dark" />
-</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&repeat=true&width=500&lines=DESIGN+%E2%80%A2+DEVELOPMENT+%E2%80%A2+INNOVATION;BUILDING+MODERN+DIGITAL+EXPERIENCES](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&duration=2500\&pause=800\&color=8B5CF6\&center=true\&vCenter=true\&repeat=true\&width=500\&lines=DESIGN+%E2%80%A2+DEVELOPMENT+%E2%80%A2+INNOVATION;BUILDING+MODERN+DIGITAL+EXPERIENCES)" />
 
-### Backend & Database
+\</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb,firebase&theme=dark" />
-</p>
+### 🎨 Frontend & UI Engineering
 
-### CMS & eCommerce
+\<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=wordpress,shopify&theme=dark" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nuxtjs,tailwind,bootstrap,materialui,ionic&theme=dark&perline=6](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nuxtjs,tailwind,bootstrap,materialui,ionic\&theme=dark\&perline=6)" />
 
-### Design & Development Tools
+\<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,vscode,git,github,postman,docker&theme=dark" />
-</p>
+\<img src="[https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Google%20Material%20Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white](https://img.shields.io/badge/Google%20Material%20Design-757575?style=for-the-badge\&logo=materialdesign\&logoColor=white)" />
 
-### AI Development
+\</div>
 
-<p>
-<img src="https://img.shields.io/badge/Claude%20AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-<img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=heart&logoColor=white" />
-<img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" />
-</p>
+### ⚙️ Backend & Database
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,laravel,php,postgres,mysql,mongodb,firebase&theme=dark&perline=6](https://skillicons.dev/icons?i=nodejs,express,laravel,php,postgres,mysql,mongodb,firebase\&theme=dark\&perline=6)" />
+
+\</div>
+
+### 🛒 CMS & eCommerce Platforms
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=wordpress,shopify,laravel&theme=dark&perline=6](https://skillicons.dev/icons?i=wordpress,shopify,laravel\&theme=dark\&perline=6)" />
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white](https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge\&logo=prestashop\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge\&logo=shopify\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Magento-EE672F?style=for-the-badge&logo=magento&logoColor=white](https://img.shields.io/badge/Magento-EE672F?style=for-the-badge\&logo=magento\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge\&logo=woocommerce\&logoColor=white)" />
+
+\</div>
+
+### 🧰 Design & Development Tools
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=figma,photoshop,illustrator,vscode,git,github,postman,docker&theme=dark&perline=6](https://skillicons.dev/icons?i=figma,photoshop,illustrator,vscode,git,github,postman,docker\&theme=dark\&perline=6)" />
+
+\</div>
+
+### 🤖 AI & Next-Gen Development
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/Claude%20AI-CC785C?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude%20AI-CC785C?style=for-the-badge\&logo=anthropic\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white](https://img.shields.io/badge/Cursor-000000?style=for-the-badge\&logo=cursor\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=heart&logoColor=white](https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge\&logo=heart\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white](https://img.shields.io/badge/Replit-F26207?style=for-the-badge\&logo=replit\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-111111?style=for-the-badge\&logo=ollama\&logoColor=white)" />
+
+\<br/>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=700&color=06B6D4&center=true&vCenter=true&repeat=true&width=450&lines=Exploring+AI+Agents;Building+LLM+Interfaces;Designing+AI+Copilots;Automating+Development+Workflows](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=14\&duration=2500\&pause=700\&color=06B6D4\&center=true\&vCenter=true\&repeat=true\&width=450\&lines=Exploring+AI+Agents;Building+LLM+Interfaces;Designing+AI+Copilots;Automating+Development+Workflows)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+**⚡ Always learning. Always building. Always innovating.**
+
+\</div>
+
 
 ---
 
